@@ -1,0 +1,103 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Mariska J. Vansteensel": {},
+    "Elmar G. M. Pels": {},
+    "Martin G. Bleichner": {},
+    "Mariana P. Branco": {},
+    "Timothy Denison": {},
+    "Zachary V. Freudenburg": {},
+    "Peter Gosselaar": {},
+    "Sacha Leinders": {},
+    "Thomas H. Ottens": {},
+    "Max A. Van Den Boom": {},
+    "Peter C. Van Rijen": {},
+    "Erik J. Aarnoutse": {},
+    "Nick F. Ramsey": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.k9f10",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1056/NEJMoa1608085",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000425",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000425",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Government of the Netherlands"
+    },
+    {
+      "funder_name": "European Union (article abstract)"
+    },
+    {
+      "funder_name": "European Union"
+    }
+  ],
+  "title": "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS: two BCI runs (Vansteensel et al., 2016)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "985 KB (6 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".mat",
+    ".py",
+    ".tsv",
+    ".txt",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Two intracranial EEG brain-computer interface runs from a patient with late-stage amyotrophic lateral sclerosis (locked-in) implanted with a fully implanted ECoG transmitter in the Utrecht NeuroProsthesis trial. Subdural electrode strips over the hand motor cortex and dorsolateral prefrontal cortex recorded signals while the patient controlled a cursor (target task) and generated brain clicks (click task) by attempting hand movements. The dataset provides continuous signals at 200 Hz with trigger events in BIDS format.",
+  "methods_description": "Continuous bipolar ECoG signals (motor strip contacts e2-e3 and dlPFC strip contacts e9-e11) were recorded at 200 Hz from a fully implanted transmitter during a cursor target task (304 s) and a click task (227.6 s). The release stored the signals as uint16 values with units and scaling not stated. They were written unchanged as BrainVision float32 files, so the values are numerically identical to the release. Triggers were converted to events.tsv.",
+  "keywords": [
+    {
+      "term": "electrocorticography"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Amyotrophic Lateral Sclerosis",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
+    },
+    {
+      "term": "locked-in syndrome"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "implant"
+    }
+  ],
+  "source_hash": "2bb0916831b38221f6d010e08b97674bbaa2afaa15dcd4652d437a5ee0b6dd0d"
+}
