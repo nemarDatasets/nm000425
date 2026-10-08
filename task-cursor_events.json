@@ -1,0 +1,26 @@
+{
+  "onset": {
+    "Description": "(begsample - 1) / 200",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "(endsample - begsample + 1) / 200",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Trigger meaning (README)"
+  },
+  "value": {
+    "Description": "Trigger value (data.data.trl column 4)",
+    "Levels": {
+      "1": "low target",
+      "2": "high target"
+    }
+  },
+  "sample": {
+    "Description": "begsample - 1 (0-based)"
+  },
+  "offset_samples": {
+    "Description": "data.data.trl column 3: offset from cue in samples (README)"
+  }
+}

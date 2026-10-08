@@ -1,0 +1,21 @@
+{
+  "TaskName": "cursor",
+  "TaskDescription": "Cursor (target) task: one-dimensional cursor control to a low or high target by attempted hand movement (README: trigger 1 = low target, 2 = high target)",
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "iEEGReference": "bipolar (README: motor strip contacts e2-e3; dlPFC strip contacts e9-e11)",
+  "iEEGPlacementScheme": "Fully implanted subdural strips over the hand motor cortex and dorsolateral prefrontal cortex (article); signals transmitted by the implanted device",
+  "Manufacturer": "Medtronic (Activa PC+S; article)",
+  "ElectricalStimulation": false,
+  "SamplingFrequency": 200.0,
+  "RecordingDuration": 304.0,
+  "RecordingType": "continuous",
+  "ECOGChannelCount": 2,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0
+}

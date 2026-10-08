@@ -1,0 +1,51 @@
+{
+  "Name": "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS: two BCI runs (Vansteensel et al., 2016)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Mariska J. Vansteensel",
+    "Elmar G. M. Pels",
+    "Martin G. Bleichner",
+    "Mariana P. Branco",
+    "Timothy Denison",
+    "Zachary V. Freudenburg",
+    "Peter Gosselaar",
+    "Sacha Leinders",
+    "Thomas H. Ottens",
+    "Max A. Van Den Boom",
+    "Peter C. Van Rijen",
+    "Erik J. Aarnoutse",
+    "Nick F. Ramsey"
+  ],
+  "Funding": [
+    "Government of the Netherlands",
+    "European Union (article abstract)"
+  ],
+  "HowToAcknowledge": "Cite Vansteensel MJ, et al. (2016) Fully implanted brain-computer interface in a locked-in patient with ALS. N Engl J Med 375:2060-2066, doi:10.1056/NEJMoa1608085; and the Dryad dataset doi:10.5061/dryad.k9f10.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1056/NEJMoa1608085",
+    "https://doi.org/10.5061/dryad.k9f10",
+    "https://clinicaltrials.gov/study/NCT02224469"
+  ],
+  "Keywords": [
+    "brain-computer interface",
+    "electrocorticography",
+    "amyotrophic lateral sclerosis",
+    "locked-in syndrome",
+    "implant",
+    "motor cortex"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5061/dryad.k9f10",
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.k9f10"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "b3w10_convert_als.py",
+      "Description": "Continuous bipolar signals from the release .mat files written as BrainVision float32 (values unchanged); triggers to events.tsv. Code in code/."
+    }
+  ]
+}

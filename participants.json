@@ -1,0 +1,15 @@
+{
+  "source_id": {
+    "Description": "Patient code in the release (BCI2000 file name prefix / data.subj_name)"
+  },
+  "age": {
+    "Description": "Not in the release",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Not in the release"
+  },
+  "diagnosis": {
+    "Description": "Article"
+  }
+}

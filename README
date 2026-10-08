@@ -1,0 +1,28 @@
+# Fully implanted ECoG brain-computer interface in a locked-in patient with ALS (Vansteensel et al., 2016)
+
+Two brain-computer interface runs from the Utrecht NeuroProsthesis (UNP) patient with late-stage amyotrophic lateral
+sclerosis: subdural electrode strips over the hand motor cortex and the dorsolateral prefrontal cortex connected to a
+fully implanted transmitter (article: ClinicalTrials.gov NCT02224469). The patient controlled a cursor (target task) and
+generated "brain clicks" (click task) by attempting hand movements.
+
+## Source
+- Dryad: Mariska J. Vansteensel, Elmar G. M. Pels, Martin G. Bleichner, Mariana P. Branco, Timothy Denison, Zachary V. Freudenburg, Peter Gosselaar, Sacha Leinders, Thomas H. Ottens, Max A. Van Den Boom, Peter C. Van Rijen, Erik J. Aarnoutse, Nick F. Ramsey. Data from: Fully implanted brain-computer interface in a locked-in patient with ALS.
+  doi:10.5061/dryad.k9f10. License CC0 1.0.
+- Article: N Engl J Med 375:2060-2066 (2016), doi:10.1056/NEJMoa1608085.
+- The 4 release files were downloaded through the Dryad API on Voyager and matched the Dryad md5 digests.
+
+## Contents
+- `sub-01/ieeg/sub-01_task-cursor_run-01`: target task, 304.0 s; `task-click`: 227.6 s. 200 Hz (README).
+- Channels: `motor_e2e3` (README CH1, motor strip contacts e2-e3) and `dlPFC_e9e11` (CH2, dlPFC strip contacts e9-e11), the
+  continuous signals `data.data.motor` / `data.data.wm`, uint16 values as stored (units and scaling not stated; n/a).
+- `events.tsv`: the trigger table `data.data.trl` (begsample, endsample, offset from cue, value).
+- `sourcedata/dryad-k9f10/`: the two .mat files and both README files. The .mat files were re-saved with one change: the
+  BCI2000 source file name in `task.dat_name` contained the full recording date; the day was set to 01
+  (UNP_Target_Task.mat: UNP001_cursortask_motor_time_20151201S001R01.dat; UNP_Click_Task.mat: UNP001_MoleTask_Motor-Time_GB_20160301S001R04.dat). MAT header dates also day 01; the same file names in the two README copies were changed the same way. The epoched copies
+  (`trialdata`) and BCI2000 parameters are kept there.
+
+## Localisation
+No coordinates are released. electrodes.tsv lists contacts e2, e3 (motor strip) and e9, e11 (dlPFC strip) with x, y, z = n/a.
+
+## Privacy
+Recording dates reduced to year and month (see above). No names. Patient code UNP001 only.

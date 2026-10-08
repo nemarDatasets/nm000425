@@ -1,0 +1,22 @@
+{
+  "onset": {
+    "Description": "(begsample - 1) / 200",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "(endsample - begsample + 1) / 200",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Trigger value (the click-task README gives the grid cell layout, see sourcedata)"
+  },
+  "value": {
+    "Description": "Trigger value (data.data.trl column 4)"
+  },
+  "sample": {
+    "Description": "begsample - 1 (0-based)"
+  },
+  "offset_samples": {
+    "Description": "data.data.trl column 3: offset from cue in samples (README)"
+  }
+}
