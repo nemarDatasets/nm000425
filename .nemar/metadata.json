@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS: two BCI runs (Vansteensel et al., 2016)",
+  "description": "Two brain-computer interface runs from the first participant of the Utrecht NeuroProsthesis study, a locked-in patient with late-stage amyotrophic lateral sclerosis. The patient had subdural electrode strips over the hand motor cortex and dorsolateral prefrontal cortex connected to a fully implanted transmitter. She controlled a cursor in a target task and generated brain clicks in a click task by attempting hand movements. The data are a BIDS conversion of the original Dryad release.",
+  "methods_description": "Two bipolar ECoG channels were recorded at 200 Hz: one from the motor strip (contacts e2-e3) and one from the dlPFC strip (contacts e9-e11). The patient performed a cursor target task (about 304 s) and a click task (about 228 s) by attempting hand movements. Trigger tables from the original release were converted to events.tsv.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Mariska J. Vansteensel": {},
     "Elmar G. M. Pels": {},
@@ -16,6 +21,33 @@
     "Erik J. Aarnoutse": {},
     "Nick F. Ramsey": {}
   },
+  "keywords": [
+    {
+      "term": "electrocorticography"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Amyotrophic Lateral Sclerosis",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
+    },
+    {
+      "term": "locked-in syndrome"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "implanted"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.k9f10",
@@ -49,14 +81,11 @@
       "funder_name": "European Union"
     }
   ],
-  "title": "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS: two BCI runs (Vansteensel et al., 2016)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "985 KB (6 files)"
   ],
@@ -68,36 +97,8 @@
     ".tsv",
     ".txt",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Two intracranial EEG brain-computer interface runs from a patient with late-stage amyotrophic lateral sclerosis (locked-in) implanted with a fully implanted ECoG transmitter in the Utrecht NeuroProsthesis trial. Subdural electrode strips over the hand motor cortex and dorsolateral prefrontal cortex recorded signals while the patient controlled a cursor (target task) and generated brain clicks (click task) by attempting hand movements. The dataset provides continuous signals at 200 Hz with trigger events in BIDS format.",
-  "methods_description": "Continuous bipolar ECoG signals (motor strip contacts e2-e3 and dlPFC strip contacts e9-e11) were recorded at 200 Hz from a fully implanted transmitter during a cursor target task (304 s) and a click task (227.6 s). The release stored the signals as uint16 values with units and scaling not stated. They were written unchanged as BrainVision float32 files, so the values are numerically identical to the release. Triggers were converted to events.tsv.",
-  "keywords": [
-    {
-      "term": "electrocorticography"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "Amyotrophic Lateral Sclerosis",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
-    },
-    {
-      "term": "locked-in syndrome"
-    },
-    {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "implant"
-    }
-  ],
-  "source_hash": "2bb0916831b38221f6d010e08b97674bbaa2afaa15dcd4652d437a5ee0b6dd0d"
+  "source_hash": "021d79ce319ff30879139cf935ee6b2400b2707adf89b2480c909ae51d0cbf07"
 }
