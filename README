@@ -26,3 +26,14 @@ No coordinates are released. electrodes.tsv lists contacts e2, e3 (motor strip) 
 
 ## Privacy
 Recording dates reduced to year and month (see above). No names. Patient code UNP001 only.
+
+## Study and ethics
+Research data: recordings of the first (and, in the article, only implanted) participant of the Utrecht NeuroProsthesis study
+(ClinicalTrials.gov NCT02224469), released by the authors on Dryad with the article Vansteensel MJ et al. (2016) N Engl J Med
+375:2060-2066, doi:10.1056/NEJMoa1608085. One participant is the whole cohort of the study, which is why the dataset is small.
+
+Verbatim from the article (Europe PMC PMC5326682, Methods, Patient):
+
+> "The study was approved by the ethics committee at the University Medical Center Utrecht in accordance with the 2013 provisions
+> of the Declaration of Helsinki. Informed consent was obtained (see the Supplementary Appendix, available with the full text of
+> this article at NEJM.org). This is the first patient to be enrolled in this program."

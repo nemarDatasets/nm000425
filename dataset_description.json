@@ -23,6 +23,9 @@
     "European Union (article abstract)"
   ],
   "HowToAcknowledge": "Cite Vansteensel MJ, et al. (2016) Fully implanted brain-computer interface in a locked-in patient with ALS. N Engl J Med 375:2060-2066, doi:10.1056/NEJMoa1608085; and the Dryad dataset doi:10.5061/dryad.k9f10.",
+  "EthicsApprovals": [
+    "The study was approved by the ethics committee at the University Medical Center Utrecht in accordance with the 2013 provisions of the Declaration of Helsinki; informed consent was obtained. Source: Vansteensel et al. 2016, N Engl J Med 375:2060-2066, doi:10.1056/NEJMoa1608085 (Methods, Patient); ClinicalTrials.gov NCT02224469."
+  ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1056/NEJMoa1608085",
     "https://doi.org/10.5061/dryad.k9f10",
