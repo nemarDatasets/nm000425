@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Vansteensel-2016-fully-10.1056/nejmoa1608085",
-  "description": "Intracranial ECoG recordings from the first participant of the Utrecht NeuroProsthesis study, a patient with late-stage amyotrophic lateral sclerosis and locked-in syndrome. Subdural electrode strips over hand motor cortex and dorsolateral prefrontal cortex were connected to a fully implanted transmitter. Two brain-computer interface runs are included: a cursor target task and a click task, in which the patient attempted hand movements to control the interface.",
-  "methods_description": "Continuous bipolar ECoG signals were recorded at 200 Hz from motor cortex and dorsolateral prefrontal cortex strip contacts via a fully implanted transmitter. The patient performed a cursor target task (about 304 s) and a click task (about 228 s) controlled by attempted hand movements. Signals were converted from the released .mat files to BrainVision format, and triggers were written to events.tsv.",
+  "title": "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS: two BCI runs (Vansteensel-2016-fully-10.1056/nejmoa1608085)",
+  "description": "Two brain-computer interface runs from a patient with late-stage amyotrophic lateral sclerosis (locked-in syndrome) who was implanted with a fully implanted ECoG system. Subdural electrode strips over the hand motor cortex and dorsolateral prefrontal cortex were connected to a fully implanted transmitter. The patient controlled a cursor in a target task and generated brain clicks in a click task by attempting hand movements. The data are a BIDS conversion of the authors' Dryad release accompanying the 2016 NEJM article.",
+  "methods_description": "Continuous bipolar ECoG signals were recorded at 200 Hz from motor cortex (contacts e2-e3) and dorsolateral prefrontal cortex (contacts e9-e11) strips through a fully implanted transmitter. Two runs were recorded: a cursor target task (304 s) and a click task (227.6 s), with the patient attempting hand movements. Triggers are provided in events.tsv.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,12 +23,10 @@
   },
   "keywords": [
     {
-      "term": "brain-computer interface"
+      "term": "electrocorticography"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "brain-computer interface"
     },
     {
       "term": "Amyotrophic Lateral Sclerosis",
@@ -99,5 +97,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4766ac19b3a6a855373ce8053a4a9643b7ade0f898f051c9782f0c6e4c879964"
+  "source_hash": "be3c3f5cceb6911c284102bad52951827a32f7e08b2dc79cd3c6145e3d8ad45d"
 }
