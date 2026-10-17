@@ -37,3 +37,7 @@ Verbatim from the article (Europe PMC PMC5326682, Methods, Patient):
 > "The study was approved by the ethics committee at the University Medical Center Utrecht in accordance with the 2013 provisions
 > of the Declaration of Helsinki. Informed consent was obtained (see the Supplementary Appendix, available with the full text of
 > this article at NEJM.org). This is the first patient to be enrolled in this program."
+
+## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
+
+Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. The values are uint16 A/D values as stored (see above); measured robust SD 15-27 units.
