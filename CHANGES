@@ -1,2 +1,5 @@
+1.0.1 2026-10-18
+  - Units: ECOG channels of 2 recordings declared µV in channels.tsv and the .vhdr headers (were n/a); data unchanged (fix-20261018).
+
 1.0.0 2026-10-08
   - BIDS conversion of Dryad doi:10.5061/dryad.k9f10 for NEMAR.

@@ -41,3 +41,7 @@ Verbatim from the article (Europe PMC PMC5326682, Methods, Patient):
 ## Reading channels with units n/a in MNE-Python (added 17 Oct 2026)
 
 Channels whose unit is `n/a` (in channels.tsv and in the BrainVision headers) hold the source values unchanged; their physical unit is not stated by the source (see above). `mne_bids.read_raw_bids` / `mne.io.read_raw_brainvision` read them with scale 1, so MNE reports the stored numbers as volts (a value of 20 appears as 20 V, i.e. 2e7 µV). Treat these numbers as source units, not volts. The values are uint16 A/D values as stored (see above); measured robust SD 15-27 units.
+
+## Units (updated 18 Oct 2026)
+
+ECOG channels of 2 recordings now say µV in channels.tsv and in the BrainVision headers. Before, the unit was `n/a`, which MNE reads as volts (values 10^6 too large). Evidence: the recording software's parameters in the release (`UNP_Click_Task.mat`, BCI2000) set SourceChGain, defined as the 'gain for each channel (A/D units -> muV)', explicitly to 1 with offset 0, i.e. the stored numbers are µV; robust SD after a 1 Hz high-pass 14-28 µV. The values still carry the converter's mid-scale offset (about 505/545), so expect a DC level of a few hundred µV; the µV label rests on the BCI2000 gain setting, not on a device calibration. Confidence: medium. Sample values (.eeg) are unchanged.
