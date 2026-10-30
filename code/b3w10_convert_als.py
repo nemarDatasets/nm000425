@@ -27,7 +27,7 @@ for task, fn, lv in (("cursor", "UNP_Target_Task.mat", {1: "low target", 2: "hig
     fs = 200.0
     names = ["motor_e2e3", "dlPFC_e9e11"]
     stem = f"sub-01_task-{task}_run-01"
-    r = write_run(D, stem, X, fs, names, ["n/a", "n/a"], ["ECOG", "ECOG"], {
+    r = write_run(D, stem, X, fs, names, ["µV", "µV"], ["ECOG", "ECOG"], {  # 1.0.1: nominal µV (BCI2000 SourceChGain 1, offset 0)
         "TaskName": task,
         "TaskDescription": ("Cursor (target) task: one-dimensional cursor control to a low or high target by attempted hand movement (README: trigger 1 = low target, 2 = high target)" if task == "cursor"
                             else "Click task ('MoleTask'): selecting a cell in a 5 x 6 grid by brain clicks generated from attempted hand movement (README)"),
@@ -37,8 +37,8 @@ for task, fn, lv in (("cursor", "UNP_Target_Task.mat", {1: "low target", 2: "hig
         "iEEGPlacementScheme": "Fully implanted subdural strips over the hand motor cortex and dorsolateral prefrontal cortex (article); signals transmitted by the implanted device",
         "Manufacturer": "Medtronic (Activa PC+S; article)",
         "ElectricalStimulation": False,
-    }, ch_extra=[{"description": "bipolar signal motor strip e2-e3 (data.data.motor; uint16 values as stored)", "group": "motor_strip", "reference": "bipolar"},
-                 {"description": "bipolar signal dlPFC strip e9-e11 (data.data.wm; uint16 values as stored)", "group": "dlPFC_strip", "reference": "bipolar"}],
+    }, ch_extra=[{"description": "bipolar signal motor strip e2-e3 (data.data.motor; uint16 values as stored); nominal µV = uncalibrated A/D units (BCI2000 SourceChGain 1, mid-scale offset ~500; independent amplifier per strip, Pels et al. 2019)", "group": "motor_strip", "reference": "bipolar"},
+                 {"description": "bipolar signal dlPFC strip e9-e11 (data.data.wm; uint16 values as stored); nominal µV = uncalibrated A/D units (BCI2000 SourceChGain 1, mid-scale offset ~500; independent amplifier per strip, Pels et al. 2019)", "group": "dlPFC_strip", "reference": "bipolar"}],
         comment=f"b3w10_convert_als.py: Dryad k9f10 {fn} data.data.motor/wm (uint16 -> float32, unchanged)")
     ev = []
     for row in trl:
