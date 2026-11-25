@@ -1,5 +1,5 @@
 {
-  "Name": "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS: two BCI runs (Vansteensel-2016-fully-10.1056/nejmoa1608085)",
+  "Name": "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS: two BCI runs",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -50,5 +50,6 @@
       "Name": "b3w10_convert_als.py",
       "Description": "Continuous bipolar signals from the release .mat files written as BrainVision float32 (values unchanged); triggers to events.tsv. Code in code/."
     }
-  ]
+  ],
+  "Version": "1.0.2"
 }

@@ -1,3 +1,7 @@
+1.0.2 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Fully implanted ECoG brain-computer interface in a locked-in patient with ALS: two BCI runs'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 1.0.1 2026-10-18
   - Units: ECOG channels of 2 recordings declared µV in channels.tsv and the .vhdr headers (were n/a); data unchanged (fix-20261018).
   - (Oct 2026, external review by J. Gadonneix, issue #1) README and channels.tsv descriptions: the µV label is nominal (BCI2000 SourceChGain 1 = uncalibrated A/D units; mid-scale offset ~500; independent amplifier per strip, Pels et al. 2019); stale 'units n/a' sentence in README Contents corrected. Units, data and headers unchanged (code/jfb1030_fix_nm000425.py).
