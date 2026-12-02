@@ -5,6 +5,11 @@ sclerosis: subdural electrode strips over the hand motor cortex and the dorsolat
 fully implanted transmitter (article: ClinicalTrials.gov NCT02224469). The patient controlled a cursor (target task) and
 generated "brain clicks" (click task) by attempting hand movements.
 
+
+## Citation and contact
+
+Mariska J. Vansteensel, Elmar G. M. Pels, Martin G. Bleichner, Mariana P. Branco, Timothy Denison, Zachary V. Freudenburg, Peter Gosselaar, Sacha Leinders, Thomas H. Ottens, Max A. Van Den Boom, Peter C. Van Rijen, Erik J. Aarnoutse, Nick F. Ramsey. "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS (Vansteensel et al., 2016)". https://datadryad.org/dataset/doi:10.5061/dryad.k9f10. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 - Dryad: Mariska J. Vansteensel, Elmar G. M. Pels, Martin G. Bleichner, Mariana P. Branco, Timothy Denison, Zachary V. Freudenburg, Peter Gosselaar, Sacha Leinders, Thomas H. Ottens, Max A. Van Den Boom, Peter C. Van Rijen, Erik J. Aarnoutse, Nick F. Ramsey. Data from: Fully implanted brain-computer interface in a locked-in patient with ALS.
   doi:10.5061/dryad.k9f10. License CC0 1.0.
@@ -56,3 +61,12 @@ the absolute HFB-power values of motor and dlPFC cannot be compared"; Pels et al
 doi:10.1016/j.clinph.2019.07.020, Fig. 3 legend). Use the signals for relative measures within a channel (e.g. power changes
 between task and rest); do not compare absolute amplitudes between the two channels or with other datasets, and remove the
 DC level before analysis.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the ethics committee at the University Medical Center Utrecht in accordance with the 2013 provisions of the Declaration of Helsinki; informed consent was obtained. Source: Vansteensel et al. 2016, N Engl J Med 375:2060-2066, doi:10.1056/NEJMoa1608085 (Methods, Patient); ClinicalTrials.gov NCT02224469..
+
+## At a glance
+
+- 1 participant(s); task(s): click, cursor (conversion is signal-identical; details in Conversion below).

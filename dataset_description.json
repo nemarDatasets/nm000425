@@ -1,5 +1,5 @@
 {
-  "Name": "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS: two BCI runs",
+  "Name": "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS (Vansteensel et al., 2016)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -41,7 +41,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5061/dryad.k9f10",
+      "DOI": "10.5061/dryad.k9f10",
       "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.k9f10"
     }
   ],
@@ -51,5 +51,5 @@
       "Description": "Continuous bipolar signals from the release .mat files written as BrainVision float32 (values unchanged); triggers to events.tsv. Code in code/."
     }
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
