@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS (Vansteensel et al., 2016)",
-  "description": "This dataset contains two brain-computer interface runs (a cursor target task and a click task) from the first participant of the Utrecht NeuroProsthesis study, a locked-in patient with late-stage ALS. Signals were recorded at 200 Hz from subdural electrode strips over the hand motor cortex and dorsolateral prefrontal cortex, connected to a fully implanted transmitter. The patient controlled a cursor and generated brain clicks by attempting hand movements. This is a signal-identical BIDS conversion of the original Dryad release.",
+  "title": "Fully implanted brain-computer interface in a locked-in patient with ALS",
+  "description": "Intracranial ECoG recordings from the first participant of the Utrecht NeuroProsthesis study, a patient with late-stage amyotrophic lateral sclerosis and locked-in syndrome who has a fully implanted brain-computer interface. Subdural electrode strips over the hand motor cortex and dorsolateral prefrontal cortex were connected to an implanted transmitter. The dataset contains two BCI runs, a cursor target task and a click task, in which the patient attempted hand movements to control a cursor and generate brain clicks. Data are in BIDS format and are converted from the original Dryad release.",
   "methods_description": "Continuous bipolar ECoG signals were recorded at 200 Hz from motor strip contacts (e2-e3) and dorsolateral prefrontal strip contacts (e9-e11) via a fully implanted transmitter. The recordings were made with BCI2000 software during a target (cursor) task of 304 s and a click task of 227.6 s. Values are stored as uncalibrated A/D units, nominally µV. Triggers are provided in events.tsv.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
@@ -23,10 +23,12 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "brain-computer interface"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "Amyotrophic Lateral Sclerosis",

@@ -1,5 +1,8 @@
-# Fully implanted ECoG brain-computer interface in a locked-in patient with ALS (Vansteensel et al., 2016)
+# Fully implanted brain-computer interface in a locked-in patient with ALS
 
+## What this dataset is
+
+BIDS (raw) iEEG dataset: Fully implanted brain-computer interface in a locked-in patient with ALS. This deposit contains 1 participant(s); 2 iEEG recording(s); task(s): click, cursor. Source record: https://datadryad.org/dataset/doi:10.5061/dryad.k9f10.
 Two brain-computer interface runs from the Utrecht NeuroProsthesis (UNP) patient with late-stage amyotrophic lateral
 sclerosis: subdural electrode strips over the hand motor cortex and the dorsolateral prefrontal cortex connected to a
 fully implanted transmitter (article: ClinicalTrials.gov NCT02224469). The patient controlled a cursor (target task) and
@@ -8,7 +11,7 @@ generated "brain clicks" (click task) by attempting hand movements.
 
 ## Citation and contact
 
-Mariska J. Vansteensel, Elmar G. M. Pels, Martin G. Bleichner, Mariana P. Branco, Timothy Denison, Zachary V. Freudenburg, Peter Gosselaar, Sacha Leinders, Thomas H. Ottens, Max A. Van Den Boom, Peter C. Van Rijen, Erik J. Aarnoutse, Nick F. Ramsey. "Fully implanted ECoG brain-computer interface in a locked-in patient with ALS (Vansteensel et al., 2016)". https://datadryad.org/dataset/doi:10.5061/dryad.k9f10. This deposit is a signal-identical BIDS conversion of that release.
+Mariska J. Vansteensel, Elmar G. M. Pels, Martin G. Bleichner, Mariana P. Branco, Timothy Denison, Zachary V. Freudenburg, Peter Gosselaar, Sacha Leinders, Thomas H. Ottens, Max A. Van Den Boom, Peter C. Van Rijen, Erik J. Aarnoutse, Nick F. Ramsey. "Fully implanted brain-computer interface in a locked-in patient with ALS". https://datadryad.org/dataset/doi:10.5061/dryad.k9f10. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 - Dryad: Mariska J. Vansteensel, Elmar G. M. Pels, Martin G. Bleichner, Mariana P. Branco, Timothy Denison, Zachary V. Freudenburg, Peter Gosselaar, Sacha Leinders, Thomas H. Ottens, Max A. Van Den Boom, Peter C. Van Rijen, Erik J. Aarnoutse, Nick F. Ramsey. Data from: Fully implanted brain-computer interface in a locked-in patient with ALS.
@@ -64,9 +67,13 @@ DC level before analysis.
 
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC0-1.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: The study was approved by the ethics committee at the University Medical Center Utrecht in accordance with the 2013 provisions of the Declaration of Helsinki; informed consent was obtained. Source: Vansteensel et al. 2016, N Engl J Med 375:2060-2066, doi:10.1056/NEJMoa1608085 (Methods, Patient); ClinicalTrials.gov NCT02224469..
 
 ## At a glance
 
 - 1 participant(s); task(s): click, cursor (conversion is signal-identical; details in Conversion below).
+
+## Conversion
+
+Converted to BIDS iEEG (`DatasetType`: `raw`) using b3w10_convert_als.py without altering the underlying signal values. Sidecar sampling frequency: 200.0 Hz.
