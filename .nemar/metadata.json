@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Fully implanted brain-computer interface in a locked-in patient with ALS",
-  "description": "Two brain-computer interface runs (cursor target task and click task) from the first participant of the Utrecht NeuroProsthesis study, a locked-in patient with late-stage ALS. Subdural electrode strips over the hand motor cortex and dorsolateral prefrontal cortex were connected to a fully implanted transmitter. The patient controlled a cursor and generated brain clicks by attempting hand movements. This is a signal-identical BIDS iEEG conversion of the original Dryad release.",
-  "methods_description": "Continuous bipolar ECoG signals were recorded at 200 Hz from motor strip contacts (e2-e3) and dlPFC strip contacts (e9-e11) via a fully implanted transmitter, using BCI2000. The cursor target task lasted 304 s and the click task 227.6 s. Trigger tables were converted to events.tsv. Values are nominal µV, stored as uncalibrated A/D units.",
+  "description": "Intracranial recordings from the first participant of the Utrecht NeuroProsthesis study, a locked-in patient with late-stage amyotrophic lateral sclerosis implanted with a fully implanted brain-computer interface. Subdural electrode strips over the hand motor cortex and dorsolateral prefrontal cortex transmit to an implanted device. The dataset includes two runs, a cursor target task and a click task, in which the patient attempted hand movements to control the interface. It is a signal-identical BIDS conversion of the Dryad release.",
+  "methods_description": "Two continuous bipolar channels were recorded at 200 Hz from subdural strips over the motor cortex (contacts e2-e3) and dorsolateral prefrontal cortex (contacts e9-e11) through a fully implanted transmitter, using BCI2000. The patient performed a cursor target task (about 304 s) and a click task (about 227.6 s) by attempting hand movements. Triggers were stored in events.tsv.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,6 +29,9 @@
       "term": "electrocorticography"
     },
     {
+      "term": "iEEG"
+    },
+    {
       "term": "Amyotrophic Lateral Sclerosis",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
@@ -37,10 +40,9 @@
       "term": "locked-in syndrome"
     },
     {
-      "term": "iEEG"
-    },
-    {
-      "term": "motor cortex"
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     }
   ],
   "related_identifiers": [
@@ -100,5 +102,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ef43aebcc0bbc0d61c90dce0689dc411f1a34b2829a13ff99415337b6368e0b6"
+  "source_hash": "86973a58e7d0f7bc4cfe047cce6caa2aff1b12ab88f4182b7b950b177a3c9c81"
 }
