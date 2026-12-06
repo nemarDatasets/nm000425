@@ -51,5 +51,5 @@
       "Description": "Continuous bipolar signals from the release .mat files written as BrainVision float32 (values unchanged); triggers to events.tsv. Code in code/."
     }
   ],
-  "Version": "1.0.4"
+  "Version": "1.0.5"
 }

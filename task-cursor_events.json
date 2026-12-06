@@ -1,24 +1,29 @@
 {
   "onset": {
     "Description": "(begsample - 1) / 200",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event onset"
   },
   "duration": {
     "Description": "(endsample - begsample + 1) / 200",
-    "Units": "s"
+    "Units": "s",
+    "LongName": "Event duration"
   },
   "trial_type": {
-    "Description": "Trigger meaning (README)"
+    "Description": "Trigger meaning (README)",
+    "LongName": "Event category"
   },
   "value": {
     "Description": "Trigger value (data.data.trl column 4)",
     "Levels": {
       "1": "low target",
       "2": "high target"
-    }
+    },
+    "LongName": "Event marker value"
   },
   "sample": {
-    "Description": "begsample - 1 (0-based)"
+    "Description": "begsample - 1 (0-based)",
+    "LongName": "Event sample"
   },
   "offset_samples": {
     "Description": "data.data.trl column 3: offset from cue in samples (README)"

@@ -1,3 +1,6 @@
+1.0.5 2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 5 entries are "not documented upstream") (enrich_events).
+
 1.0.4 2026-12-04
   - generated factual overview section from dataset metadata.
   - generated factual conversion section from dataset metadata.
