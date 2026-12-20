@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Fully implanted brain-computer interface in a locked-in patient with ALS",
-  "description": "Intracranial (subdural ECoG) recordings from the first participant of the Utrecht NeuroProsthesis study, a locked-in patient with late-stage amyotrophic lateral sclerosis implanted with a fully implanted brain-computer interface. Two runs are included: a cursor control (target) task and a 'brain click' task, both performed by attempting hand movements, recorded from electrode strips over hand motor cortex and dorsolateral prefrontal cortex. The dataset is a signal-identical BIDS conversion of the original Dryad release.",
-  "methods_description": "Continuous bipolar ECoG signals were recorded at 200 Hz from subdural strips over the hand motor cortex and dorsolateral prefrontal cortex, transmitted by a fully implanted device and acquired with BCI2000. The patient controlled a cursor or generated clicks by attempting hand movements. Values are stored as uncalibrated A/D units with nominal µV labels.",
+  "description": "Intracranial (subdural ECoG) recordings from the first participant of the Utrecht NeuroProsthesis study, a patient with late-stage amyotrophic lateral sclerosis and locked-in syndrome who has a fully implanted brain-computer interface. Two runs are included: a cursor (target) task and a click task, in which the patient attempted hand movements to control a cursor and generate brain clicks. Signals come from electrode strips over the hand motor cortex and dorsolateral prefrontal cortex. This is a signal-identical BIDS conversion of the Dryad release.",
+  "methods_description": "Two subdural electrode strips, one over hand motor cortex and one over dorsolateral prefrontal cortex, were connected to a fully implanted transmitter. Two bipolar channels were recorded at 200 Hz during a cursor target task (304 s) and a click task (227.6 s), with the patient attempting hand movements. Values are uncalibrated A/D units, nominally labeled µV. Triggers are stored in events.tsv.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,9 @@
       "term": "locked-in syndrome"
     },
     {
-      "term": "motor cortex"
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     }
   ],
   "related_identifiers": [
@@ -87,7 +89,7 @@
     "ieeg"
   ],
   "sizes": [
-    "986 KB (8 files)"
+    "1.11 MB (9 files)"
   ],
   "formats": [
     ".eeg",
@@ -100,5 +102,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "33806e19d0c8b8d7ed18f94ae5c83681ee0341e6a7183371e8c623b9dbd8a16b"
+  "source_hash": "9e47fe6b5ec3c91803494cf1af8a8790f80abe2898447c92823ae57bc5272e7a"
 }
