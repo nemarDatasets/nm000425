@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Fully implanted brain-computer interface in a locked-in patient with ALS",
-  "description": "Intracranial (subdural ECoG) recordings from the first patient with late-stage amyotrophic lateral sclerosis and locked-in syndrome implanted with the fully implanted Utrecht NeuroProsthesis brain-computer interface. Electrode strips over the hand motor cortex and dorsolateral prefrontal cortex transmit to an implanted device. The two runs cover a cursor-control (target) task and a 'brain click' task driven by attempted hand movements. This is a signal-identical BIDS conversion of the Dryad release.",
-  "methods_description": "Two bipolar channels were recorded at 200 Hz, one from a motor strip (contacts e2-e3) and one from a dorsolateral prefrontal strip (contacts e9-e11), using a fully implanted transmitter. The patient attempted hand movements to control a cursor (304 s run) or to generate clicks (227.6 s run). Stored values are uncalibrated A/D units, nominally µV, with triggers in events.tsv.",
+  "title": "Data from: Fully implanted brain-computer interface in a locked-in patient with ALS",
+  "description": "Intracranial (subdural ECoG) recordings from the first participant of the Utrecht NeuroProsthesis study, a locked-in patient with late-stage amyotrophic lateral sclerosis implanted with a fully implanted brain-computer interface. Two runs are included: a cursor control (target) task and a 'brain click' task, both performed by attempting hand movements, recorded from electrode strips over hand motor cortex and dorsolateral prefrontal cortex. The dataset is a signal-identical BIDS conversion of the original Dryad release.",
+  "methods_description": "Continuous bipolar ECoG signals were recorded at 200 Hz from subdural strips over the hand motor cortex and dorsolateral prefrontal cortex, transmitted by a fully implanted device and acquired with BCI2000. The patient controlled a cursor or generated clicks by attempting hand movements. Values are stored as uncalibrated A/D units with nominal µV labels.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,9 +40,7 @@
       "term": "locked-in syndrome"
     },
     {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+      "term": "motor cortex"
     }
   ],
   "related_identifiers": [
@@ -102,5 +100,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "79e87dabd958dc61d3e3be72ea0e7e414bfca9334150f34cbe8128ee8b0416d2"
+  "source_hash": "33806e19d0c8b8d7ed18f94ae5c83681ee0341e6a7183371e8c623b9dbd8a16b"
 }
