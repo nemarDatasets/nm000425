@@ -1,5 +1,5 @@
 {
-  "Name": "Fully implanted brain-computer interface in a locked-in patient with ALS",
+  "Name": "Data from: Fully implanted brain-computer interface in a locked-in patient with ALS",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",
@@ -42,7 +42,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5061/dryad.k9f10",
-      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.k9f10"
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.k9f10",
+      "Version": "1.0"
     }
   ],
   "GeneratedBy": [
