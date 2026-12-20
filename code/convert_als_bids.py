@@ -3,12 +3,12 @@ Source: UNP_Target_Task.mat, UNP_Click_Task.mat (+ Read_me txt). Per file: data.
 signal of one bipolar channel each (README: CH1 = motor strip e2e3, CH2 = dlPFC strip e9e11; 200 Hz), uint16 as stored
 (values written unchanged as float32; units not stated -> n/a); data.data.trl = triggers [begsample endsample offset value].
 Privacy: task.dat_name holds the BCI2000 file name with the recording date (YYYYMMDD); the sourcedata copies are re-saved
-with the day set to 01 and the MAT header date scrubbed.
-Usage: python b3w10_convert_als.py <sourcedata_dl> <bids root>"""
+with neutral codes replacing the original dat_name/date fields and the MAT header date scrubbed.
+Usage: python convert_als_bids.py <sourcedata_dl> <bids root>"""
 import json, os, re, shutil, sys
 import numpy as np, scipy.io as sio
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from b3w10_common import write_run, wtsv, wjson, sha256_file, scrub_mat_header, mat_strings, flag_strings
+from bids_io_helpers import write_run, wtsv, wjson, sha256_file, scrub_mat_header, mat_strings, flag_strings
 
 SRC, OUT = sys.argv[1], sys.argv[2]
 SD = os.path.join(OUT, "sourcedata", "dryad-k9f10"); os.makedirs(SD, exist_ok=True)
@@ -39,7 +39,7 @@ for task, fn, lv in (("cursor", "UNP_Target_Task.mat", {1: "low target", 2: "hig
         "ElectricalStimulation": False,
     }, ch_extra=[{"description": "bipolar signal motor strip e2-e3 (data.data.motor; uint16 values as stored); nominal µV = uncalibrated A/D units (BCI2000 SourceChGain 1, mid-scale offset ~500; independent amplifier per strip, Pels et al. 2019)", "group": "motor_strip", "reference": "bipolar"},
                  {"description": "bipolar signal dlPFC strip e9-e11 (data.data.wm; uint16 values as stored); nominal µV = uncalibrated A/D units (BCI2000 SourceChGain 1, mid-scale offset ~500; independent amplifier per strip, Pels et al. 2019)", "group": "dlPFC_strip", "reference": "bipolar"}],
-        comment=f"b3w10_convert_als.py: Dryad k9f10 {fn} data.data.motor/wm (uint16 -> float32, unchanged)")
+        comment=f"convert_als_bids.py: Dryad k9f10 {fn} data.data.motor/wm (uint16 -> float32, unchanged)")
     ev = []
     for row in trl:
         b, e, off, val = [int(x) for x in row[:4]]
@@ -63,7 +63,7 @@ for fn in ("Read_me_Target_task.txt", "Read_me_Click_task.txt"):
     shutil.copy(os.path.join(SRC, fn), os.path.join(SD, fn))
 wtsv(os.path.join(OUT, "sub-01", "sub-01_scans.tsv"), ["filename", "acq_time"], scans)
 os.makedirs(os.path.join(OUT, "code"), exist_ok=True)
-for fn in (__file__, "b3w10_common.py", "b3w3_common.py"):
+for fn in (__file__, "bids_io_helpers.py", "bids_common.py"):
     shutil.copy(os.path.join(os.path.dirname(os.path.abspath(__file__)), os.path.basename(fn)), os.path.join(OUT, "code", os.path.basename(fn)))
 json.dump(report, open(os.path.join(OUT, "code", "conversion_report.json"), "w"), indent=1, default=str)
 print("CONVERT_DONE")

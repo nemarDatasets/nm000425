@@ -46,7 +46,7 @@ d = load('UNP-Click_Task.mat');
 
 >> task_info = d.task
 
-             dat_name: 'UNP001_MoleTask_Motor-Time_GB_20160301S001R04.dat'
+             dat_name: 'sub-01_task-click_run-01.dat'
             threshold: 0.9000
         active_period: 0.8000
      smoothing_filter: {[6]  'equally weighted'}

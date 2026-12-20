@@ -25,13 +25,11 @@
  ],
  "privacy": {
   "UNP_Target_Task.mat": {
-   "dat_name_original_month": "2015-12",
-   "dat_name_written": "UNP001_cursortask_motor_time_20151201S001R01.dat",
+   "dat_name_written": "sub-01_task-cursor_run-01.dat",
    "flags_after": []
   },
   "UNP_Click_Task.mat": {
-   "dat_name_original_month": "2016-03",
-   "dat_name_written": "UNP001_MoleTask_Motor-Time_GB_20160301S001R04.dat",
+   "dat_name_written": "sub-01_task-click_run-01.dat",
    "flags_after": []
   }
  }

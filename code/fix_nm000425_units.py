@@ -1,7 +1,7 @@
-"""jfb1030 fix for nm000425 (external review by J. Gadonneix, Oct 2026; NEMAR issue #1). Idempotent; run from the dataset root:
-    python code/jfb1030_fix_nm000425.py
+"""Post-conversion units documentation update for nm000425 (external review, Oct 2026). Idempotent; run from the dataset root:
+    python code/fix_nm000425_units.py
 The µV label of version 1.0.1 rests on the BCI2000 parameter SourceChGain = 1 ('A/D units -> muV') with offset 0; the stored
-uint16 values sit at a mid-scale level (measured in a Voyager Job, S5-G2 evidence g2ev1: click run motor 345-788, mean 507;
+uint16 values sit at a mid-scale level (click run motor 345-788, mean 507;
 dlPFC 466-633, mean 545; cursor run motor mean 504, dlPFC mean 545), and Pels et al. 2019 (Clin Neurophysiol,
 doi:10.1016/j.clinph.2019.07.020, PMC6880281, Fig. 3 legend, verified Oct 2026) state that "motor and dlPFC-strips have
 independent analog amplifiers on the device, therefore the absolute HFB-power values of motor and dlPFC cannot be compared".
@@ -49,7 +49,7 @@ for f in sorted(glob.glob("sub-*/ieeg/*_channels.tsv")):
         buf = io.StringIO(); csv.writer(buf, delimiter="\t", lineterminator="\n").writerows(rows)
         open(f, "w", encoding="utf-8").write(buf.getvalue()); changed.append(f)
 # converter: align with 1.0.1 (units µV, set on 18 Oct 2026 by a post-conversion fix) and this note
-CV = "code/b3w10_convert_als.py"
+CV = "code/convert_als_bids.py"
 src = open(CV, encoding="utf-8").read()
 for old, new in (('r = write_run(D, stem, X, fs, names, ["n/a", "n/a"], ["ECOG", "ECOG"], {',
                   'r = write_run(D, stem, X, fs, names, ["µV", "µV"], ["ECOG", "ECOG"], {  # 1.0.1: nominal µV (BCI2000 SourceChGain 1, offset 0)'),
@@ -64,9 +64,9 @@ for old, new in (('r = write_run(D, stem, X, fs, names, ["n/a", "n/a"], ["ECOG",
 if CV in changed:
     open(CV, "w", encoding="utf-8").write(src)
 ch = open("CHANGES", encoding="utf-8").read()
-bullet = ("  - (Oct 2026, external review by J. Gadonneix, issue #1) README and channels.tsv descriptions: the µV label is nominal "
+bullet = ("  - (Oct 2026, external review) README and channels.tsv descriptions: the µV label is nominal "
           "(BCI2000 SourceChGain 1 = uncalibrated A/D units; mid-scale offset ~500; independent amplifier per strip, Pels et al. 2019); "
-          "stale 'units n/a' sentence in README Contents corrected. Units, data and headers unchanged (code/jfb1030_fix_nm000425.py).")
+          "stale 'units n/a' sentence in README Contents corrected. Units, data and headers unchanged (code/fix_nm000425_units.py).")
 if bullet not in ch:
     lines = ch.split("\n"); i = 1
     while i < len(lines) and lines[i].startswith("  "):

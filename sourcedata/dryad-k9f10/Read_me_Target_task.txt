@@ -43,7 +43,7 @@ d = load('UNP-Target_Task.mat');
 
 >> task_info = d.task
 
-      dat_name: 'UNP001_cursortask_motor_time_20151201S001R01.dat'
+      dat_name: 'sub-01_task-cursor_run-01.dat'
         offset: 5.2161
           gain: 0.9768
          score: 93             %accuracy 93%

@@ -1,10 +1,10 @@
-"""Shared helpers for batch-3 W10 (wave 3) conversions, run inside Voyager Jobs. Builds on b3w3_common.
+"""Shared helpers for BIDS iEEG conversions. Builds on bids_common.
 write_run(): one continuous recording -> BrainVision (IEEE float32, MULTIPLEXED) + channels.tsv + ieeg.json + vmrk markers,
 with a read-back check through MNE. mat_strings(): every string stored in a .mat (scipy / h5py) for the privacy review."""
 import json, os, re, sys
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from b3w3_common import wtsv, wjson, write_vhdr, sha256_file, scrub_mat_header, ym01, add_electrodes_na  # noqa: F401
+from bids_common import wtsv, wjson, write_vhdr, sha256_file, scrub_mat_header, ym01, add_electrodes_na  # noqa: F401
 
 CH_COLS = ["name", "type", "units", "low_cutoff", "high_cutoff", "sampling_frequency", "reference", "group", "status", "status_description", "description"]
 

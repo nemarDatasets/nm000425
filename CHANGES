@@ -1,13 +1,18 @@
-1.0.5 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (0 of 5 entries are "not documented upstream") (enrich_events).
+1.0.6	2026-12-20
+  - Replaced recording dates and BCI2000 session/file identifiers (dat_name, DataDirectory, SubjectName, StorageTime) with neutral codes inside sourcedata/dryad-k9f10/*.mat, Read_me_*.txt, and code/conversion_report.json; scrubbed MAT header dates (signal arrays unchanged).
+  - Renamed worker-tagged scripts in code/ neutrally (convert_als_bids.py, bids_io_helpers.py, bids_common.py, fix_nm000425_units.py), removed external reviewer name and login tag from CHANGES 1.0.1 and code/, and corrected CHANGES 1.0.5 events provenance wording.
+  - Matched README H1 to dataset_description.json Name ('Data from: ...'), merged legacy Units section into Nominal µV section with a brief historical note, added File Layout section, and added official NEMAR CC0-1.0 LICENSE.
 
-1.0.4 2026-12-04
+1.0.5	2026-12-06
+  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper and associated publication (0 of 5 entries are "not documented upstream").
+
+1.0.4	2026-12-04
   - generated factual overview section from dataset metadata.
   - generated factual conversion section from dataset metadata.
   - repaired false no-licence boilerplate for open SPDX licence.
   - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
 
-1.0.3 2026-12-02
+1.0.3	2026-12-02
   - Enrichment: Name 'Fully implanted ECoG brain-computer interface in a locked-in patient with ALS: two BCI runs' -> author title.
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
@@ -15,13 +20,13 @@
   - Enrichment: README at-a-glance.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
-1.0.2 2026-11-25
+1.0.2	2026-11-25
   - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Fully implanted ECoG brain-computer interface in a locked-in patient with ALS: two BCI runs'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
   - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
 
-1.0.1 2026-10-18
+1.0.1	2026-10-18
   - Units: ECOG channels of 2 recordings declared µV in channels.tsv and the .vhdr headers (were n/a); data unchanged (fix-20261018).
-  - (Oct 2026, external review by J. Gadonneix, issue #1) README and channels.tsv descriptions: the µV label is nominal (BCI2000 SourceChGain 1 = uncalibrated A/D units; mid-scale offset ~500; independent amplifier per strip, Pels et al. 2019); stale 'units n/a' sentence in README Contents corrected. Units, data and headers unchanged (code/jfb1030_fix_nm000425.py).
+  - (Oct 2026, external review) README and channels.tsv descriptions: the µV label is nominal (BCI2000 SourceChGain 1 = uncalibrated A/D units; mid-scale offset ~500; independent amplifier per strip, Pels et al. 2019); stale 'units n/a' sentence in README Contents corrected. Units, data and headers unchanged (code/fix_nm000425_units.py).
 
-1.0.0 2026-10-08
+1.0.0	2026-10-08
   - BIDS conversion of Dryad doi:10.5061/dryad.k9f10 for NEMAR.

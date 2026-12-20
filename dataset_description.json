@@ -48,9 +48,9 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "b3w10_convert_als.py",
+      "Name": "convert_als_bids.py",
       "Description": "Continuous bipolar signals from the release .mat files written as BrainVision float32 (values unchanged); triggers to events.tsv. Code in code/."
     }
   ],
-  "Version": "1.0.5"
+  "Version": "1.0.6"
 }
