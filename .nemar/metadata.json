@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Fully implanted brain-computer interface in a locked-in patient with ALS",
-  "description": "Intracranial (subdural ECoG) recordings from the first participant of the Utrecht NeuroProsthesis study, a patient with late-stage amyotrophic lateral sclerosis and locked-in syndrome who has a fully implanted brain-computer interface. Two runs are included: a cursor (target) task and a click task, in which the patient attempted hand movements to control a cursor and generate brain clicks. Signals come from electrode strips over the hand motor cortex and dorsolateral prefrontal cortex. This is a signal-identical BIDS conversion of the Dryad release.",
-  "methods_description": "Two subdural electrode strips, one over hand motor cortex and one over dorsolateral prefrontal cortex, were connected to a fully implanted transmitter. Two bipolar channels were recorded at 200 Hz during a cursor target task (304 s) and a click task (227.6 s), with the patient attempting hand movements. Values are uncalibrated A/D units, nominally labeled µV. Triggers are stored in events.tsv.",
+  "description": "Two intracranial (electrocorticography) brain-computer interface runs from the first participant of the Utrecht NeuroProsthesis study, a patient with late-stage amyotrophic lateral sclerosis and locked-in syndrome. Subdural electrode strips over the hand motor cortex and dorsolateral prefrontal cortex were connected to a fully implanted transmitter. The patient controlled a cursor (target task) and generated brain clicks (click task) by attempting hand movements. This is a BIDS conversion of the Dryad release.",
+  "methods_description": "Two bipolar ECoG channels (motor strip contacts e2-e3 and dlPFC strip contacts e9-e11) were recorded at 200 Hz from a fully implanted device using BCI2000. Two runs were recorded: a cursor target task (about 304 s) and a click task (about 228 s). Signals are stored as uncalibrated A/D values (nominal µV) in BrainVision format, with triggers in events.tsv.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,10 +26,9 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "electrocorticography"
-    },
-    {
-      "term": "iEEG"
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
     },
     {
       "term": "Amyotrophic Lateral Sclerosis",
@@ -37,12 +36,17 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000690"
     },
     {
-      "term": "locked-in syndrome"
+      "term": "Locked-In Syndrome",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000080422"
     },
     {
       "term": "Motor Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "iEEG"
     }
   ],
   "related_identifiers": [
@@ -102,5 +106,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9e47fe6b5ec3c91803494cf1af8a8790f80abe2898447c92823ae57bc5272e7a"
+  "source_hash": "cbefb6908ec073708c325ee3e495a4743ff30872120bd351e981a2c690efc0b4"
 }
