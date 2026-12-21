@@ -31,7 +31,7 @@ Mariska J. Vansteensel, Elmar G. M. Pels, Martin G. Bleichner, Mariana P. Branco
 No coordinates are released. electrodes.tsv lists contacts e2, e3 (motor strip) and e9, e11 (dlPFC strip) with x, y, z = n/a.
 
 ## Privacy
-Recording dates and BCI2000 source file/session identifiers in `sourcedata/` were replaced with neutral codes (`sub-01_task-cursor_run-01.dat`, `sub-01_task-click_run-01.dat`) and MAT header dates scrubbed. No personal names or dates finer than publication year appear in the dataset.
+Recording dates and BCI2000 source file/session identifiers in `sourcedata/` were replaced with neutral codes (`sub-01_task-cursor_run-01.dat`, `sub-01_task-click_run-01.dat`) and MAT header dates scrubbed. No participant names or dates finer than publication year appear in the dataset. The two upstream README copies in `sourcedata/dryad-k9f10/` (`Read_me_Target_task.txt`, `Read_me_Click_task.txt`) keep the name of one of the listed authors and the source lab's group contact address as published on Dryad.
 
 ## Study and ethics
 Research data: recordings of the first (and, in the article, only implanted) participant of the Utrecht NeuroProsthesis study
