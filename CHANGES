@@ -2,6 +2,7 @@
   - Replaced recording dates and BCI2000 session/file identifiers (dat_name, DataDirectory, SubjectName, StorageTime) with neutral codes inside sourcedata/dryad-k9f10/*.mat, Read_me_*.txt, and code/conversion_report.json; scrubbed MAT header dates (signal arrays unchanged).
   - Renamed worker-tagged scripts in code/ neutrally (convert_als_bids.py, bids_io_helpers.py, bids_common.py, fix_nm000425_units.py), removed external reviewer name and login tag from CHANGES 1.0.1 and code/, and corrected CHANGES 1.0.5 events provenance wording.
   - Matched README H1 to dataset_description.json Name ('Data from: ...'), merged legacy Units section into Nominal µV section with a brief historical note, added File Layout section, and added official NEMAR CC0-1.0 LICENSE.
+  - 2026-12-21: README Privacy wording corrected: no participant names appear; the upstream Read_me copies in sourcedata keep a listed author's name and the source lab's group contact address as published.
 
 1.0.5	2026-12-06
   - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper and associated publication (0 of 5 entries are "not documented upstream").
